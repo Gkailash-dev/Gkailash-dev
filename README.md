@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kailash Kumar G 👋</h1>
+<h1 align="center">Hi, I'm Kailash Kumar G </h1>
 <h3 align="center">Backend Developer | Java & Spring Boot</h3>
 
 <p align="center">
